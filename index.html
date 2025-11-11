@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexUI Framework - Главная</title>
+  <link rel="stylesheet" href="nexui.css">
+  <style>
+    body {
+      background: var(--bg-primary);
+      color: var(--text-primary);
+    }
+
+    .hero-section {
+      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-info) 100%);
+      padding: 6rem 0;
+      text-align: center;
+    }
+    
+    .demo-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .demo-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-xl);
+    }
+    
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--color-primary);
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    .section-alt {
+      background: var(--bg-secondary);
+    }
+  </style>
+</head>
+<body data-theme="dark">
+  <!-- Navigation -->
+  <nav class="navbar" style="background: var(--bg-secondary); border-bottom: 1px solid var(--border-primary);">
+    <div class="navbar-container">
+      <div class="navbar-brand">
+        <span class="text-2xl font-bold" style="color: var(--color-primary);">NexUI</span>
+      </div>
+      <button class="navbar-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="navbar-menu">
+        <a href="#demos" class="navbar-link">Демо</a>
+        <a href="#examples" class="navbar-link">Примеры</a>
+        <a href="#features" class="navbar-link">Возможности</a>
+        <a href="docs.html" class="navbar-link">Документация</a>
+        <!-- Fixed theme toggle button to use data-theme attribute -->
+        <button id="theme-toggle" class="btn btn-ghost btn-sm ml-4" aria-label="Toggle theme" style="margin-left: 1rem;">
+          <svg id="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <h1 class="text-6xl font-bold text-white mb-4">NexUI Framework</h1>
+      <p class="text-xl text-white opacity-90 mb-8">Современный CSS/JS фреймворк для быстрой разработки интерфейсов</p>
+      <div class="flex gap-4 justify-center flex-wrap">
+        <a href="#demos" class="btn btn-lg bg-white hover:bg-gray-100" style="color: var(--color-primary);">
+          Посмотреть демо
+        </a>
+        <a href="docs.html" class="btn btn-lg btn-outline" style="border-color: white; color: white;">
+          Документация
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-16">
+    <div class="container">
+      <h2 class="text-4xl font-bold mb-12 text-center" style="color: var(--text-heading);">Возможности фреймворка</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="feature-icon mx-auto">⚡</div>
+          <h3 class="text-xl font-semibold mb-3" style="color: var(--text-heading);">Утилитарные классы</h3>
+          <p style="color: var(--text-secondary);">Более 500+ utility-классов для flexbox, grid, spacing, typography и других стилей</p>
+        </div>
+        <div class="text-center">
+          <div class="feature-icon mx-auto">🎨</div>
+          <h3 class="text-xl font-semibold mb-3" style="color: var(--text-heading);">Готовые компоненты</h3>
+          <p style="color: var(--text-secondary);">Кнопки, карточки, формы, модальные окна, alerts, badges и многое другое</p>
+        </div>
+        <div class="text-center">
+          <div class="feature-icon mx-auto">🌙</div>
+          <h3 class="text-xl font-semibold mb-3" style="color: var(--text-heading);">Темная тема</h3>
+          <p style="color: var(--text-secondary);">Встроенная поддержка светлой и темной темы через CSS-переменные</p>
+        </div>
+        <div class="text-center">
+          <div class="feature-icon mx-auto">📱</div>
+          <h3 class="text-xl font-semibold mb-3" style="color: var(--text-heading);">Адаптивность</h3>
+          <p style="color: var(--text-secondary);">Mobile-first подход с responsive классами для всех экранов</p>
+        </div>
+        <div class="text-center">
+          <div class="feature-icon mx-auto">⚙️</div>
+          <h3 class="text-xl font-semibold mb-3" style="color: var(--text-heading);">JavaScript API</h3>
+          <p style="color: var(--text-secondary);">Интерактивные компоненты с простым и мощным JavaScript API</p>
+        </div>
+        <div class="text-center">
+          <div class="feature-icon mx-auto">🎯</div>
+          <h3 class="text-xl font-semibold mb-3" style="color: var(--text-heading);">Легкий вес</h3>
+          <p style="color: var(--text-secondary);">Оптимизированный код без зависимостей, быстрая загрузка</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo Pages Section -->
+  <section id="demos" class="py-16 section-alt">
+    <div class="container">
+      <h2 class="text-4xl font-bold text-center mb-4" style="color: var(--text-heading);">Демо-страницы</h2>
+      <p class="text-center mb-12" style="color: var(--text-secondary);">Примеры полноценных страниц, созданных на NexUI</p>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Landing Page Demo -->
+        <div class="card demo-card">
+          <div class="card-body">
+            <div class="mb-4">
+              <span class="badge badge-primary">Популярное</span>
+            </div>
+            <h3 class="text-2xl font-semibold mb-3" style="color: var(--text-heading);">Landing Page</h3>
+            <p class="mb-6" style="color: var(--text-secondary);">Современная целевая страница с hero-секцией, карточками функций и CTA-элементами</p>
+            <a href="demos/landing.html" class="btn btn-primary w-full">
+              Открыть демо →
+            </a>
+          </div>
+        </div>
+
+        <!-- Dashboard Demo -->
+        <div class="card demo-card">
+          <div class="card-body">
+            <div class="mb-4">
+              <span class="badge badge-success">Новое</span>
+            </div>
+            <h3 class="text-2xl font-semibold mb-3" style="color: var(--text-heading);">Dashboard</h3>
+            <p class="mb-6" style="color: var(--text-secondary);">Полнофункциональная админ-панель со статистикой, таблицами и графиками</p>
+            <a href="demos/dashboard.html" class="btn btn-primary w-full">
+              Открыть демо →
+            </a>
+          </div>
+        </div>
+
+        <!-- Login Page Demo -->
+        <div class="card demo-card">
+          <div class="card-body">
+            <div class="mb-4">
+              <span class="badge badge-info">Основное</span>
+            </div>
+            <h3 class="text-2xl font-semibold mb-3" style="color: var(--text-heading);">Login Page</h3>
+            <p class="mb-6" style="color: var(--text-secondary);">Страница входа с формой авторизации, валидацией и социальными кнопками</p>
+            <a href="demos/login.html" class="btn btn-primary w-full">
+              Открыть демо →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Component Examples Section -->
+  <section id="examples" class="py-16">
+    <div class="container">
+      <h2 class="text-4xl font-bold text-center mb-4" style="color: var(--text-heading);">Примеры компонентов</h2>
+      <p class="text-center mb-12" style="color: var(--text-secondary);">Изучите отдельные компоненты и их использование</p>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Buttons Example -->
+        <a href="examples/buttons.html" class="card card-hover text-decoration-none">
+          <div class="card-body text-center">
+            <div class="text-4xl mb-3">🔘</div>
+            <h4 class="text-lg font-semibold mb-2" style="color: var(--text-heading);">Кнопки</h4>
+            <p class="text-sm" style="color: var(--text-secondary);">Все варианты кнопок и состояния</p>
+          </div>
+        </a>
+
+        <!-- Cards Example -->
+        <a href="examples/cards.html" class="card card-hover text-decoration-none">
+          <div class="card-body text-center">
+            <div class="text-4xl mb-3">🃏</div>
+            <h4 class="text-lg font-semibold mb-2" style="color: var(--text-heading);">Карточки</h4>
+            <p class="text-sm" style="color: var(--text-secondary);">Различные стили карточек</p>
+          </div>
+        </a>
+
+        <!-- Forms Example -->
+        <a href="examples/forms.html" class="card card-hover text-decoration-none">
+          <div class="card-body text-center">
+            <div class="text-4xl mb-3">📝</div>
+            <h4 class="text-lg font-semibold mb-2" style="color: var(--text-heading);">Формы</h4>
+            <p class="text-sm" style="color: var(--text-secondary);">Input, textarea, select и валидация</p>
+          </div>
+        </a>
+
+        <!-- Modals Example -->
+        <a href="examples/modals.html" class="card card-hover text-decoration-none">
+          <div class="card-body text-center">
+            <div class="text-4xl mb-3">💬</div>
+            <h4 class="text-lg font-semibold mb-2" style="color: var(--text-heading);">Модальные окна</h4>
+            <p class="text-sm" style="color: var(--text-secondary);">Интерактивные модальные окна</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- More Components Info -->
+      <div class="mt-12 text-center">
+        <div class="card inline-block max-w-2xl">
+          <div class="card-body">
+            <h3 class="text-xl font-semibold mb-3" style="color: var(--text-heading);">Больше компонентов</h3>
+            <p class="mb-4" style="color: var(--text-secondary);">Badges, Alerts, Tables, Spinners, Tabs, Accordions, Dropdowns, Toasts и многое другое включено в фреймворк</p>
+            <a href="docs.html" class="btn btn-secondary">
+              Полная документация
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Getting Started Section -->
+  <section class="py-16 section-alt">
+    <div class="container">
+      <h2 class="text-4xl font-bold text-center mb-12" style="color: var(--text-heading);">Быстрый старт</h2>
+      
+      <div class="max-w-3xl mx-auto">
+        <div class="card">
+          <div class="card-body">
+            <h3 class="text-xl font-semibold mb-4" style="color: var(--text-heading);">1. Подключите CSS</h3>
+            <pre style="background: var(--code-bg); color: var(--code-text); padding: 1rem; border-radius: var(--radius-lg); overflow-x: auto; margin-bottom: 1.5rem;"><code>&lt;link rel="stylesheet" href="nexui.css"&gt;</code></pre>
+
+            <h3 class="text-xl font-semibold mb-4" style="color: var(--text-heading);">2. Подключите JavaScript (опционально)</h3>
+            <pre style="background: var(--code-bg); color: var(--code-text); padding: 1rem; border-radius: var(--radius-lg); overflow-x: auto; margin-bottom: 1.5rem;"><code>&lt;script src="nexui/nexui.js"&gt;&lt;/script&gt;</code></pre>
+
+            <h3 class="text-xl font-semibold mb-4" style="color: var(--text-heading);">3. Используйте компоненты</h3>
+            <pre style="background: var(--code-bg); color: var(--code-text); padding: 1rem; border-radius: var(--radius-lg); overflow-x: auto;"><code>&lt;button class="btn btn-primary"&gt;Click me&lt;/button&gt;
+&lt;div class="card"&gt;
+  &lt;div class="card-body"&gt;
+    &lt;h3 class="card-title"&gt;Card Title&lt;/h3&gt;
+    &lt;p&gt;Card content&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8" style="background: var(--bg-primary); border-top: 1px solid var(--border-primary);">
+    <div class="container text-center">
+      <p class="mb-2" style="color: var(--text-secondary);">NexUI Framework - Современный CSS/JS фреймворк</p>
+      <p class="text-sm" style="color: var(--text-muted);">Создано с использованием чистого CSS и JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="nexui/nexui.js"></script>
+  <script src="nexui/js/theme.js"></script>
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeIconMoon = document.getElementById('theme-icon-moon');
+    const themeIconSun = document.getElementById('theme-icon-sun');
+    const body = document.body;
+
+    // Load saved theme or default to dark
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    body.setAttribute('data-theme', savedTheme);
+    updateThemeIcons(savedTheme);
+
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = body.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      
+      body.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+      updateThemeIcons(newTheme);
+    });
+
+    function updateThemeIcons(theme) {
+      if (theme === 'dark') {
+        themeIconMoon.style.display = 'block';
+        themeIconSun.style.display = 'none';
+      } else {
+        themeIconMoon.style.display = 'none';
+        themeIconSun.style.display = 'block';
+      }
+    }
+  </script>
+</body>
+</html>

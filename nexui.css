@@ -1,0 +1,133 @@
+/**
+ * NexUI CSS Framework
+ * Modern, utility-first CSS framework for rapid UI development
+ * Version: 1.0.0
+ */
+
+/* Core Styles */
+@import url("./nexui/core/reset.css");
+@import url("./nexui/core/variables.css");
+
+/* Utility Classes */
+@import url("./nexui/utilities/display.css");
+@import url("./nexui/utilities/flexbox.css");
+@import url("./nexui/utilities/grid.css");
+@import url("./nexui/utilities/spacing.css");
+@import url("./nexui/utilities/typography.css");
+@import url("./nexui/utilities/colors.css");
+@import url("./nexui/utilities/borders.css");
+@import url("./nexui/utilities/sizing.css");
+@import url("./nexui/utilities/position.css");
+@import url("./nexui/utilities/effects.css");
+
+/* Components */
+@import url("./nexui/components/index.css");
+
+/* Container */
+.container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1536px;
+  }
+}
+
+/* Responsive Utilities */
+@media (min-width: 640px) {
+  .sm\:flex {
+    display: flex;
+  }
+  .sm\:grid {
+    display: grid;
+  }
+  .sm\:hidden {
+    display: none;
+  }
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sm\:text-lg {
+    font-size: var(--font-size-lg);
+  }
+}
+
+@media (min-width: 768px) {
+  .md\:flex {
+    display: flex;
+  }
+  .md\:grid {
+    display: grid;
+  }
+  .md\:hidden {
+    display: none;
+  }
+  .md\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .md\:text-xl {
+    font-size: var(--font-size-xl);
+  }
+  .md\:text-2xl {
+    font-size: var(--font-size-2xl);
+  }
+  .md\:text-3xl {
+    font-size: var(--font-size-3xl);
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:flex {
+    display: flex;
+  }
+  .lg\:grid {
+    display: grid;
+  }
+  .lg\:hidden {
+    display: none;
+  }
+  .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .lg\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .lg\:text-4xl {
+    font-size: var(--font-size-4xl);
+  }
+  .lg\:text-5xl {
+    font-size: var(--font-size-5xl);
+  }
+}
